@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jogo da velaha</title>
+  <style>
+     * {
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+     }
+     main {
+      width: 100vw;
+      height: 100vh;
+      background-color: aquamarine;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-flow: column nowrap;
+     }
+    .conteiner {
+      width: 300px;
+      height: 300px;
+      background-color: beige;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      grid-template-rows: repeat(3,1fr);
+    }
+    .caixa {
+      border: 1px solid red;
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+    <h1>JOGO DA VELHA</h1>
+    <div class="conteiner">
+      <div class="caixa" id="caixa1" onclick="caixa1()" onmouseenter="entro1()"></div>
+      <div class="caixa" id="caixa2"></div>
+      <div class="caixa" id="caixa3"></div>
+      <div class="caixa" id="caixa4"></div>
+      <div class="caixa" id="caixa5"></div>
+      <div class="caixa" id="caixa6"></div>
+      <div class="caixa" id="caixa7"></div>
+      <div class="caixa" id="caixa8"></div>
+      <div class="caixa" id="caixa9"></div>
+    </div>
+  </main>
+  <script>
+    var c1 = document.getElementById('caixa1')
+    function caixa1(){
+      
+    }
+    function entro1(){
+      c1.style.backgroundColor = 'blue'
+
+    }
+  </script>
+</body>
+</html>
