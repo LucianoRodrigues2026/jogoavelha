@@ -9,15 +9,20 @@
       margin: 0px;
       padding: 0px;
       box-sizing: border-box;
+      font-style: normal;
+      font-family: 'Courier New', Courier, monospace;
      }
      main {
       width: 100vw;
       height: 100vh;
-      background-color: aquamarine;
+      background-color: rgb(50, 103, 85);
       display: flex;
       justify-content: center;
       align-items: center;
       flex-flow: column nowrap;
+      h1 {
+        color: rgb(3, 3, 186);
+      }
      }
     .conteiner {
       width: 300px;
@@ -28,7 +33,22 @@
       grid-template-rows: repeat(3,1fr);
     }
     .caixa {
-      border: 1px solid red;
+      border: 1px solid rgb(255, 7, 7);
+      background-size: cover;
+      background-position: center;
+    }
+    input {
+      box-shadow: 0px 0px 10px white;
+      color: blue;
+      font-weight: bolder;
+      font-variant: small-caps;
+      font-size: 1.3em;
+      margin-top: 50px;
+      padding: 25px;
+      background-color:aquamarine;
+    }
+    input:hover{
+      background-color: aqua;
     }
 
   </style>
@@ -37,29 +57,61 @@
   <main>
     <h1>JOGO DA VELHA</h1>
     <div class="conteiner">
-      <div class="caixa" id="caixa1" onclick="caixa1()" onmouseenter="entro1()" onmouseout="saiu1()"></div>
-      <div class="caixa" id="caixa2"></div>
-      <div class="caixa" id="caixa3"></div>
-      <div class="caixa" id="caixa4"></div>
-      <div class="caixa" id="caixa5"></div>
-      <div class="caixa" id="caixa6"></div>
-      <div class="caixa" id="caixa7"></div>
-      <div class="caixa" id="caixa8"></div>
-      <div class="caixa" id="caixa9"></div>
+      <div class="caixa" id="caixa1" onclick="caixa1()"></div>
+      <div class="caixa" id="caixa2" onclick="caixa2()"></div>
+      <div class="caixa" id="caixa3" onclick="caixa3()"></div>
+      <div class="caixa" id="caixa4" onclick="caixa4()"></div>
+      <div class="caixa" id="caixa5" onclick="caixa5()"></div>
+      <div class="caixa" id="caixa6" onclick="caixa6()"></div>
+      <div class="caixa" id="caixa7" onclick="caixa7()"></div>
+      <div class="caixa" id="caixa8" onclick="caixa8()"></div>
+      <div class="caixa" id="caixa9" onclick="caixa9()"></div>
     </div>
+    <input id="butão" type="button" value="Novo jogo" onclick="clicou()">
   </main>
   <script>
-    var c1 = document.getElementById('caixa1')
-    function caixa1(){
-      c1.innerHTML = 'x'
-      c1.style.backgroundColor = 'red'
+    function clicou(){
+      var B = window.document.getElementById('butão')
+      B.style.backgroundColor = '#f2ff7f'
+      location.reload()
     }
-    function entro1(){
-      c1.style.backgroundColor = 'blue'
 
+
+    function caixa1(){
+      var c1 = document.getElementById('caixa1')
+      c1.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
     }
-    function saiu1(){
-      c1.style.backgroundColor = '#f5f5dc'
+    function caixa2(){
+      var c2 = document.getElementById('caixa2')
+      c2.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
+    }
+    function caixa3(){
+      var c3 = document.getElementById('caixa3')
+      c3.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
+    }
+    function caixa4(){
+      var c4 = document.getElementById('caixa4')
+      c4.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
+    }
+    function caixa5(){
+      var c5 = document.getElementById('caixa5')
+      c5.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
+    }
+    function caixa6(){
+      var c6 = document.getElementById('caixa6')
+      c6.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
+    }
+    function caixa7(){
+      var c7 = document.getElementById('caixa7')
+      c7.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
+    }
+    function caixa8(){
+      var c8 = document.getElementById('caixa8')
+      c8.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
+    }
+    function caixa9(){
+      var c9 = document.getElementById('caixa9')
+      c9.style.backgroundImage = "url('img/Jogo da Velha (X).jpg')"
     }
   </script>
 </body>
