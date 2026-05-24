@@ -22,7 +22,7 @@
     .conteiner {
       width: 300px;
       height: 300px;
-      background-color: beige;
+      background-color: #f5f5dc;
       display: grid;
       grid-template-columns: repeat(3,1fr);
       grid-template-rows: repeat(3,1fr);
@@ -37,7 +37,7 @@
   <main>
     <h1>JOGO DA VELHA</h1>
     <div class="conteiner">
-      <div class="caixa" id="caixa1" onclick="caixa1()" onmouseenter="entro1()"></div>
+      <div class="caixa" id="caixa1" onclick="caixa1()" onmouseenter="entro1()" onmouseout="saiu1()"></div>
       <div class="caixa" id="caixa2"></div>
       <div class="caixa" id="caixa3"></div>
       <div class="caixa" id="caixa4"></div>
@@ -51,11 +51,15 @@
   <script>
     var c1 = document.getElementById('caixa1')
     function caixa1(){
-      
+      c1.innerHTML = 'x'
+      c1.style.backgroundColor = 'red'
     }
     function entro1(){
       c1.style.backgroundColor = 'blue'
 
+    }
+    function saiu1(){
+      c1.style.backgroundColor = '#f5f5dc'
     }
   </script>
 </body>
